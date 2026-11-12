@@ -1,5 +1,7 @@
 # yemreak's Homebrew Tap
 
+> **[optionOS](https://optionos.app/)** — Show AI what you mean. Stay in your flow. <!-- optionos -->
+
 Personal Homebrew formulas.
 
 ## Install
