@@ -1,10 +1,10 @@
 cask "optionos" do
-  version "0.10.5,50157"
-  sha256 "abab50d28e75609c7e4908fba9f98b2daed8ead08ea4a25b6b9009048c2f8787"
+  version "0.10.17,80197"
+  sha256 "45937e974fab66f30c949a9e5cbe823a40c26e406bc3ae7013756a7b9c6f8e25"
 
   url "https://api.optionos.app/v1/release/#{version.csv.second}.zip"
   name "OptionOS"
-  desc "Stay in flow. Your agent gets it the first time"
+  desc "Your agent works. You stay in flow"
   homepage "https://optionos.app/"
 
   livecheck do
